@@ -88,3 +88,7 @@ git clone https://github.com/eclipse-oniro4openharmony/app-smartGesture.git
 * Connect the watch using IP connection
 * Sign the application with valid signature configurations
 * Click `run` on DevEco Studio to install the application
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
